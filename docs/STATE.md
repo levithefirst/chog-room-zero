@@ -64,6 +64,7 @@ Core Feel Gate: BLOCKED on owner playtests. G10: automated PASS; playtest not ru
 | TM, MP, ID/SP, UIX, UIX2 | claude | ccr-e7fadb8f-qtochk | see H32-H43 | Owner 2026-10-18..21 | live |
 | SHARDS/MAP | grokbot | same | see H44/H45 | Owner 2026-10-21 | live (a1d5c4b) |
 | UP | claude | same | see H46 | Owner 2026-10-23 | H46; Hoarder/Pack Rat reach unproven |
+| RQ | grokbot | grokbot/readme-architecture | README.md, docs/STATE.md | Owner 2026-10-31 (README quality pass) | PR open, not merged |
 | RC-8 | claude | PR #10 | see H16 | Owner RC-8 mandate | PR #10 not merged (owner decides) |
 
 ## Handoffs
